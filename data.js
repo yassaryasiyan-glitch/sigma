@@ -75,6 +75,7 @@ window.SIGMA_DATA = {
       priceUsd: "13.99",
       url: "https://s.click.aliexpress.com/e/_c3l5n4Gv",
       icon: "perfume",
+      image: "https://ae-pic-a1.aliexpress-media.com/kf/Sf5271fad5eff426bae2b05fc45c9f4697.jpg",
     },
     {
       id: "spice-rack",
@@ -105,6 +106,7 @@ window.SIGMA_DATA = {
       priceUsd: "17.87",
       url: "https://s.click.aliexpress.com/e/_c3dYdR0f",
       icon: "hoodie",
+      image: "https://ae-pic-a1.aliexpress-media.com/kf/Se29ebb47467d4cc7afc47857b6c55cd9I.jpg",
     },
     {
       id: "bands",
@@ -135,6 +137,7 @@ window.SIGMA_DATA = {
       priceUsd: "23.19",
       url: "https://m.shein.com/ar/product-p-572493538.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "fashion",
+      image: "https://img.ltwebstatic.com/v4/j/smartflow/2026/10/07/12/17913699156464e5a1efd82dd0e16cc7ac2763f6c2_thumbnail_900x.webp",
     },
     {
       id: "shein-shoes",
@@ -145,6 +148,7 @@ window.SIGMA_DATA = {
       priceUsd: "11.81",
       url: "https://m.shein.com/ar/product-p-461329398.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "shoe",
+      image: "https://img.ltwebstatic.com/v4/j/spmp/2026/05/08/e9/17782228656df14c893e24558a7d19678bb5141281_thumbnail_900x.webp",
     },
     {
       id: "shein-yoga-mat",
@@ -155,6 +159,7 @@ window.SIGMA_DATA = {
       priceUsd: "8.00",
       url: "https://m.shein.com/ar/product-p-569281226.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "fitness",
+      image: "https://img.ltwebstatic.com/v4/j/pi/2026/09/21/62/17899782722fac71a6a5738907f237d45037fb9e2e_thumbnail_405x.avif",
     },
     {
       id: "shein-perfume",
@@ -165,6 +170,7 @@ window.SIGMA_DATA = {
       priceUsd: "4.00",
       url: "https://m.shein.com/ar/product-p-163755595.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "perfume",
+      image: "https://img.ltwebstatic.com/v4/j/spmp/2025/08/12/ba/175498371543b417a8ca8e65b5a5dc7af0e7cd8468_thumbnail_405x.avif",
     },
     {
       id: "shein-desk-lamp",
@@ -175,6 +181,7 @@ window.SIGMA_DATA = {
       priceUsd: "3.84",
       url: "https://m.shein.com/ar/product-p-334455195.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "home",
+      image: "https://img.ltwebstatic.com/v4/j/spmp/2026/06/12/31/17812296111e87100d994b9fcea3e177461c6ed351_thumbnail_405x.avif",
     },
     {
       id: "shein-kids-toy",
@@ -185,6 +192,7 @@ window.SIGMA_DATA = {
       priceUsd: "4.26",
       url: "https://m.shein.com/ar/product-p-162822360.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "kids",
+      image: "https://img.ltwebstatic.com/images3_spmp/2024/12/04/82/173328182127f6e5b1c35bac432a75c8f98e407886_thumbnail_405x.avif",
     },
     {
       id: "shein-rc-car",
@@ -195,6 +203,7 @@ window.SIGMA_DATA = {
       priceUsd: "12.26",
       url: "https://m.shein.com/ar/product-p-580456690.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "gifts",
+      image: "https://img.ltwebstatic.com/v4/p/spmp/2026/11/10/5b/17942994491e6470ec5ae0769b992987d989fe7147_thumbnail_405x.avif",
     },
   ],
 

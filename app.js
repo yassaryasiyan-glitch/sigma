@@ -244,8 +244,9 @@
         return `
       <article class="offer-card">
         <div class="offer-visual">
-          <span class="offer-partner-tag">${o.partner}</span>
           ${ICONS[o.icon] || ICONS.gifts}
+          ${o.image ? `<img class="offer-img" src="${o.image}" alt="${lang === "ar" ? o.titleAr : o.titleEn}" loading="lazy" onerror="this.remove()">` : ""}
+          <span class="offer-partner-tag">${o.partner}</span>
         </div>
         <div>
           <div class="offer-cat">${catLabel}</div>

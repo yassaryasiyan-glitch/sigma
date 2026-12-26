@@ -1009,3 +1009,8 @@ html[dir="rtl"] .code-box {
  .section-head{align-items:center}
 }
 @media(max-width:380px){.offers-grid{gap:.55rem}.offer-price-val{font-size:1.02rem}.offer-price-kwd{font-size:.8rem}}
+
+/* Real product photos */
+.offer-visual{overflow:hidden}
+.offer-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.offer-partner-tag{z-index:2}
