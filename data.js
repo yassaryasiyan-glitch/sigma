@@ -14,10 +14,10 @@ window.SIGMA_DATA = {
     contactInstagram: "@sigma.kw",
   },
 
-  // كود ورابط Temu — استبدل الرابط برابط الإحالة الخاص بك من حساب Temu
+  // كود ورابط Temu — رابط الإحالة الخاص بـ Sigma
   temu: {
     code: "rfd667655",
-    url: "https://www.temu.com/",
+    url: "https://temu.to/k/ek900i12qrn",
     titleAr: "تسوق على Temu",
     titleEn: "Shop on Temu",
     descAr: "استخدم الكود عند التسجيل للاستفادة من عروض Temu للمستخدمين الجدد.",
@@ -53,7 +53,7 @@ window.SIGMA_DATA = {
       titleAr: "حذاء رياضي خفيف للجري والمشي",
       titleEn: "Lightweight Running & Walking Sneakers",
       priceUsd: "9.79",
-      url: "https://www.aliexpress.com/",
+      url: "https://s.click.aliexpress.com/e/_c3tJh9V9",
       icon: "shoe",
     },
     {
@@ -63,7 +63,7 @@ window.SIGMA_DATA = {
       titleAr: "سماعات بلوتوث لاسلكية بعزل ضوضاء",
       titleEn: "Wireless ANC Bluetooth Earbuds",
       priceUsd: "8.72",
-      url: "https://www.aliexpress.com/",
+      url: "https://s.click.aliexpress.com/e/_c3iWjKZ7",
       icon: "audio",
     },
     {
@@ -73,7 +73,7 @@ window.SIGMA_DATA = {
       titleAr: "عطر عربي للرجال — 100 مل",
       titleEn: "Arabic Eau de Parfum for Men — 100ml",
       priceUsd: "13.99",
-      url: "https://www.aliexpress.com/",
+      url: "https://s.click.aliexpress.com/e/_c3l5n4Gv",
       icon: "perfume",
     },
     {
@@ -83,7 +83,7 @@ window.SIGMA_DATA = {
       titleAr: "منظم رف توابل عملي للمطبخ",
       titleEn: "Kitchen Spice Rack Organizer",
       priceUsd: "6.99",
-      url: "https://www.aliexpress.com/",
+      url: "https://s.click.aliexpress.com/e/_c4K8y3eL",
       icon: "home",
     },
     {
@@ -93,7 +93,7 @@ window.SIGMA_DATA = {
       titleAr: "كتاب أنشطة تعليمية للأطفال",
       titleEn: "Kids Educational Activity Book",
       priceUsd: "7.46",
-      url: "https://www.aliexpress.com/",
+      url: "https://s.click.aliexpress.com/e/_c4aYFf6N",
       icon: "book",
     },
     {
@@ -103,7 +103,7 @@ window.SIGMA_DATA = {
       titleAr: "هودي شتوي مبطن للرجال",
       titleEn: "Men's Lined Winter Hoodie",
       priceUsd: "17.87",
-      url: "https://www.aliexpress.com/",
+      url: "https://s.click.aliexpress.com/e/_c3dYdR0f",
       icon: "hoodie",
     },
     {
@@ -113,7 +113,7 @@ window.SIGMA_DATA = {
       titleAr: "طقم أحزمة مقاومة للتمرين (11 قطعة)",
       titleEn: "11-Piece Resistance Bands Set",
       priceUsd: "7.25",
-      url: "https://www.aliexpress.com/",
+      url: "https://s.click.aliexpress.com/e/_c4Y8u1Pz",
       icon: "fitness",
     },
     {
@@ -123,7 +123,7 @@ window.SIGMA_DATA = {
       titleAr: "ساعة ذكية AMOLED بمكالمات بلوتوث",
       titleEn: "AMOLED Smartwatch with Bluetooth Calls",
       priceUsd: "10.48",
-      url: "https://www.aliexpress.com/",
+      url: "https://s.click.aliexpress.com/e/_c3b6tWcT",
       icon: "watch",
     },
     {
