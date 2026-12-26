@@ -1,5 +1,13 @@
 (() => {
-  const data = window.SIGMA_DATA;
+  const data = window.SIGMA_DATA || { categories: [], offers: [], temu: {}, shein: {}, brand: {}, faqs: [] };
+  data.categories = Array.isArray(data.categories) ? data.categories : [];
+  data.offers = Array.isArray(data.offers) ? data.offers : [];
+  data.temu = data.temu || {};
+  data.shein = data.shein || {};
+  data.brand = data.brand || {};
+  data.faqs = Array.isArray(data.faqs) ? data.faqs : [];
+  const byId = (id) => document.getElementById(id);
+  const setText = (id, value) => { const el = byId(id); if (el && value != null) el.textContent = value; };
   let lang = "ar";
   let activeCategory = "all";
 
@@ -123,22 +131,23 @@
       if (c[key]) el.textContent = c[key];
     });
 
-    document.getElementById("lang-ar").classList.toggle("active", lang === "ar");
-    document.getElementById("lang-en").classList.toggle("active", lang === "en");
+    byId("lang-ar")?.classList.toggle("active", lang === "ar");
+    byId("lang-en")?.classList.toggle("active", lang === "en");
 
-    document.getElementById("temu-title").textContent = lang === "ar" ? data.temu.titleAr : data.temu.titleEn;
-    document.getElementById("temu-desc").textContent = lang === "ar" ? data.temu.descAr : data.temu.descEn;
-    document.getElementById("temu-code").textContent = data.temu.code;
-    document.getElementById("temu-link").href = data.temu.url;
-    document.getElementById("copy-btn").textContent = c.copyCode;
-    document.getElementById("copy-btn").classList.remove("copied");
-    document.getElementById("shein-title").textContent = lang === "ar" ? data.shein.titleAr : data.shein.titleEn;
-    document.getElementById("shein-desc").textContent = lang === "ar" ? data.shein.descAr : data.shein.descEn;
-    document.getElementById("shein-code").textContent = data.shein.code;
-    document.getElementById("copy-shein-btn").textContent = c.copyCode;
-    document.getElementById("copy-shein-btn").classList.remove("copied");
+    setText("temu-title", lang === "ar" ? data.temu.titleAr : data.temu.titleEn);
+    setText("temu-desc", lang === "ar" ? data.temu.descAr : data.temu.descEn);
+    setText("temu-code", data.temu.code);
+    if (byId("temu-link") && data.temu.url) byId("temu-link").href = data.temu.url;
+    setText("copy-btn", c.copyCode);
+    byId("copy-btn")?.classList.remove("copied");
+    setText("shein-title", lang === "ar" ? data.shein.titleAr : data.shein.titleEn);
+    setText("shein-desc", lang === "ar" ? data.shein.descAr : data.shein.descEn);
+    setText("shein-code", data.shein.code);
+    setText("copy-shein-btn", c.copyCode);
+    byId("copy-shein-btn")?.classList.remove("copied");
 
-    const stepsEl = document.getElementById("steps-grid");
+    const stepsEl = byId("steps-grid");
+    if (!stepsEl) return;
     stepsEl.innerHTML = c.steps
       .map(
         (s, i) => `
@@ -152,7 +161,8 @@
   }
 
   function renderCategories() {
-    const grid = document.getElementById("categories-grid");
+    const grid = byId("categories-grid");
+    if (!grid) return;
     grid.innerHTML = data.categories
       .map(
         (cat) => `
@@ -169,13 +179,14 @@
         activeCategory = btn.getAttribute("data-cat-jump");
         renderFilters();
         renderOffers();
-        document.getElementById("offers").scrollIntoView({ behavior: "smooth" });
+        byId("offers")?.scrollIntoView({ behavior: "smooth" });
       });
     });
   }
 
   function renderFilters() {
-    const bar = document.getElementById("filter-bar");
+    const bar = byId("filter-bar");
+    if (!bar) return;
     const items = [
       { id: "all", label: t().allFilter },
       ...data.categories.map((cat) => ({
@@ -203,7 +214,8 @@
   }
 
   function renderOffers() {
-    const grid = document.getElementById("offers-grid");
+    const grid = byId("offers-grid");
+    if (!grid) return;
     const filtered =
       activeCategory === "all"
         ? data.offers
@@ -241,9 +253,10 @@
   }
 
   function openModal(type) {
-    const modal = document.getElementById("info-modal");
-    const titleEl = document.getElementById("modal-title");
-    const bodyEl = document.getElementById("modal-body");
+    const modal = byId("info-modal");
+    const titleEl = byId("modal-title");
+    const bodyEl = byId("modal-body");
+    if (!modal || !titleEl || !bodyEl) return;
     const c = t();
 
     if (type === "faq") {
@@ -273,28 +286,28 @@
   }
 
   function closeModal() {
-    document.getElementById("info-modal").classList.remove("open");
+    byId("info-modal")?.classList.remove("open");
   }
 
   function renderAll() {
-    renderText();
-    renderCategories();
-    renderFilters();
-    renderOffers();
+    // Render offers first so a missing optional element can never hide them.
+    [renderCategories, renderFilters, renderOffers, renderText].forEach((fn) => {
+      try { fn(); } catch (err) { console.error(err); }
+    });
   }
 
   // Events
-  document.getElementById("lang-ar").addEventListener("click", () => {
+  byId("lang-ar")?.addEventListener("click", () => {
     lang = "ar";
     renderAll();
   });
 
-  document.getElementById("lang-en").addEventListener("click", () => {
+  byId("lang-en")?.addEventListener("click", () => {
     lang = "en";
     renderAll();
   });
 
-  document.getElementById("copy-btn").addEventListener("click", async () => {
+  byId("copy-btn")?.addEventListener("click", async () => {
     const btn = document.getElementById("copy-btn");
     try {
       await navigator.clipboard.writeText(data.temu.code);
@@ -314,7 +327,7 @@
     }, 2200);
   });
 
-  document.getElementById("copy-shein-btn").addEventListener("click", async () => {
+  byId("copy-shein-btn")?.addEventListener("click", async () => {
     const btn = document.getElementById("copy-shein-btn");
     try {
       await navigator.clipboard.writeText(data.shein.code);
@@ -334,24 +347,25 @@
     }, 2200);
   });
 
-  const menuBtn = document.getElementById("menu-btn");
-  const drawer = document.getElementById("mobile-drawer");
-  menuBtn.addEventListener("click", () => {
+  const menuBtn = byId("menu-btn");
+  const drawer = byId("mobile-drawer");
+  menuBtn?.addEventListener("click", () => {
+    if (!drawer) return;
     const open = drawer.classList.toggle("open");
     menuBtn.setAttribute("aria-expanded", String(open));
   });
-  drawer.querySelectorAll("a").forEach((a) => {
+  drawer?.querySelectorAll("a").forEach((a) => {
     a.addEventListener("click", () => {
       drawer.classList.remove("open");
-      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn?.setAttribute("aria-expanded", "false");
     });
   });
 
   document.querySelectorAll("[data-modal]").forEach((btn) => {
     btn.addEventListener("click", () => openModal(btn.getAttribute("data-modal")));
   });
-  document.getElementById("modal-close").addEventListener("click", closeModal);
-  document.getElementById("info-modal").addEventListener("click", (e) => {
+  byId("modal-close")?.addEventListener("click", closeModal);
+  byId("info-modal")?.addEventListener("click", (e) => {
     if (e.target.id === "info-modal") closeModal();
   });
   document.addEventListener("keydown", (e) => {
