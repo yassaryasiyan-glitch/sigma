@@ -350,6 +350,7 @@ button {
   width: min(100%, 300px);
   height: auto;
   display: block;
+  object-fit: contain;
   margin-bottom: 1.25rem;
 }
 
@@ -905,18 +906,22 @@ html[dir="rtl"] .code-box {
 
   .hero-emblem {
     order: -1;
-    flex-direction: row;
-    text-align: start;
-    justify-content: flex-start;
-    padding: 1rem 1.2rem;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    padding: 1.25rem;
   }
 
   .hero-logo-full {
-    display: none;
+    display: block;
+    width: min(100%, 280px);
+    height: auto;
+    object-fit: contain;
+    margin-inline: auto;
   }
 
   .hero-logo-mobile {
-    display: flex;
+    display: none;
   }
 
   .hero-emblem-meta {
