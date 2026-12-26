@@ -174,15 +174,24 @@
     const grid = byId("categories-grid");
     if (!grid) return;
     grid.innerHTML = data.categories
-      .map(
-        (cat) => `
+      .map((cat) => {
+        const catOffers = data.offers.filter((o) => o.category === cat.id);
+        const photoOffer =
+          catOffers.find((o) => o.image && o.partner === "SHEIN") ||
+          catOffers.find((o) => o.image);
+        return `
       <button type="button" class="cat-card" data-cat-jump="${cat.id}">
-        <span class="cat-icon">${ICONS[cat.id] || ICONS.gifts}</span>
-        <span class="cat-card-title">${lang === "ar" ? cat.labelAr : cat.labelEn}</span>
-        <span class="cat-card-hint">${lang === "ar" ? cat.hintAr : cat.hintEn}</span>
-        <span class="cat-count">${data.offers.filter((o) => o.category === cat.id).length} ${lang === "ar" ? "عروض" : "offers"}</span>
-      </button>`
-      )
+        <span class="cat-photo">
+          <span class="cat-icon">${ICONS[cat.id] || ICONS.gifts}</span>
+          ${photoOffer ? `<img class="cat-img" src="${photoOffer.image}" alt="${lang === "ar" ? cat.labelAr : cat.labelEn}" loading="lazy" onerror="this.remove()">` : ""}
+        </span>
+        <span class="cat-card-body">
+          <span class="cat-card-title">${lang === "ar" ? cat.labelAr : cat.labelEn}</span>
+          <span class="cat-card-hint">${lang === "ar" ? cat.hintAr : cat.hintEn}</span>
+          <span class="cat-count">${catOffers.length} ${lang === "ar" ? "عروض" : "offers"}</span>
+        </span>
+      </button>`;
+      })
       .join("");
 
     grid.querySelectorAll("[data-cat-jump]").forEach((btn) => {

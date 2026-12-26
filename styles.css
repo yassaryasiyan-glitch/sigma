@@ -1014,3 +1014,17 @@ html[dir="rtl"] .code-box {
 .offer-visual{overflow:hidden}
 .offer-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .offer-partner-tag{z-index:2}
+
+/* Category cards with real offer photos */
+.cat-card{padding:0;overflow:hidden;gap:0}
+.cat-photo{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:4/3;background:radial-gradient(circle at 50% 38%,#fff8ea,#efe4cf);overflow:hidden}
+.cat-photo .cat-icon{margin:0;width:52px;height:52px;border-radius:14px}
+.cat-photo .cat-icon svg{width:28px;height:28px}
+.cat-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cat-card-body{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;width:100%;padding:.8rem .9rem .9rem;text-align:start}
+.cat-card-body .cat-count{margin-top:.15rem}
+@media(max-width:780px){
+ .cat-card{flex-basis:150px;min-height:0}
+ .cat-card-body{padding:.65rem .75rem .75rem}
+ .cat-card-title{font-size:.95rem}
+}
