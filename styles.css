@@ -1030,3 +1030,13 @@ html[dir="rtl"] .code-box {
 }
 
 .single-disclosure{margin-bottom:2rem}
+
+/* Clear result-led hero and uniform cards */
+.hero-trust{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:560px}
+.hero-trust span{display:flex;align-items:center;gap:.45rem;border-radius:14px;padding:.55rem .8rem}
+.hero-trust span::before{content:"✓";color:var(--gold-bright);font-weight:900}
+.offer-card{height:100%}
+.offer-title{min-height:2.7em}
+.offer-footer{margin-top:auto}
+.cat-card{height:100%}
+@media(max-width:780px){.hero-trust{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-trust span{font-size:.78rem;padding:.5rem .6rem}}
