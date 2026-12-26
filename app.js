@@ -27,7 +27,7 @@
       navHow: "كيف يعمل؟",
       region: "الكويت",
       kicker: "عروض مختارة للكويت",
-      heroTitle: "أفضل صفقات AliExpress و Temu في مكان واحد",
+      heroTitle: "أفضل صفقات AliExpress و Temu و SHEIN في مكان واحد",
       heroSub: "تصفح العروض المختارة هنا، وانتقل لإتمام الشراء والدفع والشحن مباشرة على موقع المتجر الشريك.",
       heroCta: "تصفح العروض",
       heroSecondary: "كيف يعمل؟",
@@ -45,10 +45,10 @@
       howTitle: "كيف يعمل سيجما؟",
       steps: [
         { title: "اختر العرض", desc: "تصفح الأقسام السبعة واختر المنتج المناسب لك." },
-        { title: "انتقل للشريك", desc: "يفتح لك المنتج مباشرة على AliExpress أو Temu." },
+        { title: "انتقل للشريك", desc: "يفتح لك المنتج مباشرة على AliExpress أو Temu أو SHEIN." },
         { title: "ادفع واستلم منه", desc: "الطلب والشحن والاسترجاع تتم لدى الشركة الشريكة." },
       ],
-      disclosureLine: "إفصاح الشراكة: روابط Sigma بالعمولة دون أي تكلفة إضافية عليك.",
+      disclosureLine: "إفصاح الشراكة: روابط Sigma وأكوادها (بما فيها كود SHEIN) بالعمولة دون أي تكلفة إضافية عليك، والأسعار تقريبية بالدولار والسعر النهائي عند الشريك قبل الدفع.",
       footerFaq: "الأسئلة الشائعة",
       footerTerms: "الخصوصية والشروط",
       footerContact: "تواصل معنا",
@@ -56,7 +56,7 @@
       privacyTitle: "الخصوصية والشروط",
       privacyHtml: `
         <p><strong>سياسة الخصوصية:</strong> لا يتطلب تصفح Sigma تسجيل دخول أو إنشاء حساب، ولا نقوم بجمع بيانات الدفع أو العناوين.</p>
-        <p><strong>الشروط:</strong> Sigma منصة تسويق بالعمولة تعرض روابط لشركاء معتمدين (AliExpress و Temu). الأسعار تقريبية وقابلة للتغيير، والمسؤولية الكاملة عن الطلب والشحن والاسترجاع لدى المتجر الشريك.</p>
+        <p><strong>الشروط:</strong> Sigma منصة تسويق بالعمولة تعرض روابط لشركاء معتمدين (AliExpress و Temu و SHEIN). الأسعار تقريبية وقابلة للتغيير، والمسؤولية الكاملة عن الطلب والشحن والاسترجاع لدى المتجر الشريك.</p>
       `,
       contactTitle: "تواصل معنا",
       contactNote: "يمكنك تحديث البريد وحساب التواصل بسهولة من ملف data.js:",
@@ -70,7 +70,7 @@
       navHow: "How it works",
       region: "Kuwait",
       kicker: "Curated deals for Kuwait",
-      heroTitle: "Top AliExpress & Temu finds in one calm place",
+      heroTitle: "Top AliExpress, Temu & SHEIN finds in one calm place",
       heroSub: "Discover handpicked partner deals here, then complete checkout, shipping, and returns directly on the partner store.",
       heroCta: "Browse Offers",
       heroSecondary: "How it works",
@@ -88,10 +88,10 @@
       howTitle: "How Sigma works",
       steps: [
         { title: "Pick a deal", desc: "Browse the 7 clean categories and pick what you like." },
-        { title: "Visit partner", desc: "Open the deal directly on AliExpress or Temu." },
+        { title: "Visit partner", desc: "Open the deal directly on AliExpress, Temu or SHEIN." },
         { title: "Buy from them", desc: "Payment, shipping, and returns happen at the partner." },
       ],
-      disclosureLine: "Affiliate disclosure: Sigma may earn commission at no extra cost to you.",
+      disclosureLine: "Affiliate disclosure: Sigma links and codes (including the SHEIN code) may earn commission at no extra cost to you; prices are approximate in USD and the final price is shown by the partner before payment.",
       footerFaq: "FAQ",
       footerTerms: "Privacy & Terms",
       footerContact: "Contact",
@@ -99,7 +99,7 @@
       privacyTitle: "Privacy & Terms",
       privacyHtml: `
         <p><strong>Privacy:</strong> Browsing Sigma requires no account or login. We do not collect payment details or shipping addresses.</p>
-        <p><strong>Terms:</strong> Sigma is an affiliate storefront linking to AliExpress and Temu. Prices are approximate and subject to change; checkout, delivery, and returns are handled by the partner store.</p>
+        <p><strong>Terms:</strong> Sigma is an affiliate storefront linking to AliExpress, Temu and SHEIN. Prices are approximate and subject to change; checkout, delivery, and returns are handled by the partner store.</p>
       `,
       contactTitle: "Contact",
       contactNote: "Update your official email and handle anytime inside data.js:",
@@ -132,6 +132,11 @@
     document.getElementById("temu-link").href = data.temu.url;
     document.getElementById("copy-btn").textContent = c.copyCode;
     document.getElementById("copy-btn").classList.remove("copied");
+    document.getElementById("shein-title").textContent = lang === "ar" ? data.shein.titleAr : data.shein.titleEn;
+    document.getElementById("shein-desc").textContent = lang === "ar" ? data.shein.descAr : data.shein.descEn;
+    document.getElementById("shein-code").textContent = data.shein.code;
+    document.getElementById("copy-shein-btn").textContent = c.copyCode;
+    document.getElementById("copy-shein-btn").classList.remove("copied");
 
     const stepsEl = document.getElementById("steps-grid");
     stepsEl.innerHTML = c.steps
@@ -296,6 +301,26 @@
     } catch {
       const temp = document.createElement("textarea");
       temp.value = data.temu.code;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand("copy");
+      temp.remove();
+    }
+    btn.textContent = t().copied;
+    btn.classList.add("copied");
+    setTimeout(() => {
+      btn.textContent = t().copyCode;
+      btn.classList.remove("copied");
+    }, 2200);
+  });
+
+  document.getElementById("copy-shein-btn").addEventListener("click", async () => {
+    const btn = document.getElementById("copy-shein-btn");
+    try {
+      await navigator.clipboard.writeText(data.shein.code);
+    } catch {
+      const temp = document.createElement("textarea");
+      temp.value = data.shein.code;
       document.body.appendChild(temp);
       temp.select();
       document.execCommand("copy");

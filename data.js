@@ -24,6 +24,15 @@ window.SIGMA_DATA = {
     descEn: "Use the code at sign-up for eligible new-user offers on Temu.",
   },
 
+  // كود SHEIN — كود الإحالة الخاص بـ Sigma لدى SHEIN
+  shein: {
+    code: "AQ26SKW",
+    titleAr: "تسوق على SHEIN",
+    titleEn: "Shop on SHEIN",
+    descAr: "استخدم كود الإحالة AQ26SKW عند التسوق على SHEIN، والشراء والدفع والشحن والإرجاع لدى SHEIN مباشرة.",
+    descEn: "Use referral code AQ26SKW when shopping on SHEIN; checkout, shipping and returns are handled by SHEIN directly.",
+  },
+
   // الأقسام السبعة (بدون أي تكرار أو تداخل)
   categories: [
     { id: "fashion", labelAr: "أزياء", labelEn: "Fashion", hintAr: "ملابس نسائية ورجالية", hintEn: "Women & men apparel" },
@@ -117,6 +126,76 @@ window.SIGMA_DATA = {
       url: "https://www.aliexpress.com/",
       icon: "watch",
     },
+    {
+      id: "shein-dress",
+      category: "fashion",
+      partner: "SHEIN",
+      titleAr: "Modelyn فستان نسائي أنيق مزين بالدانتيل وحزام معدني",
+      titleEn: "Modelyn Elegant Women's Lace Dress with Metal Belt",
+      priceUsd: "23.19",
+      url: "https://m.shein.com/ar/product-p-572493538.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
+      icon: "fashion",
+    },
+    {
+      id: "shein-shoes",
+      category: "sports",
+      partner: "SHEIN",
+      titleAr: "أحذية جري خفيفة الوزن وقابلة للتنفس للجنسين",
+      titleEn: "Lightweight Breathable Unisex Running Shoes",
+      priceUsd: "11.81",
+      url: "https://m.shein.com/ar/product-p-461329398.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
+      icon: "shoe",
+    },
+    {
+      id: "shein-yoga-mat",
+      category: "sports",
+      partner: "SHEIN",
+      titleAr: "حصيرة يوغا متعددة الألوان فائقة الرقة",
+      titleEn: "Ultra-Thin Multicolor Yoga Mat",
+      priceUsd: "8.00",
+      url: "https://m.shein.com/ar/product-p-569281226.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
+      icon: "fitness",
+    },
+    {
+      id: "shein-perfume",
+      category: "beauty",
+      partner: "SHEIN",
+      titleAr: "عطر فيري الملاك 50 مل برائحة وردة وردية",
+      titleEn: "Fairy Angel Perfume 50ml Pink Rose Scent",
+      priceUsd: "4.00",
+      url: "https://m.shein.com/ar/product-p-163755595.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
+      icon: "perfume",
+    },
+    {
+      id: "shein-desk-lamp",
+      category: "home",
+      partner: "SHEIN",
+      titleAr: "مصباح مكتب LED بقاعدة دائرية بيضاء قابل للشحن",
+      titleEn: "Rechargeable LED Desk Lamp with White Round Base",
+      priceUsd: "3.84",
+      url: "https://m.shein.com/ar/product-p-334455195.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
+      icon: "home",
+    },
+    {
+      id: "shein-kids-toy",
+      category: "kids",
+      partner: "SHEIN",
+      titleAr: "لوح تطابق الأشكال 3D لعبة تعليمية معرفية مبكرة",
+      titleEn: "3D Shape Matching Board Early Learning Toy",
+      priceUsd: "4.26",
+      url: "https://m.shein.com/ar/product-p-162822360.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
+      icon: "kids",
+    },
+    {
+      id: "shein-rc-car",
+      category: "gifts",
+      partner: "SHEIN",
+      titleAr: "سيارة درفت رباعية الدفع بالتحكم عن بعد 2.4 جيجاهرتز",
+      titleEn: "2.4GHz 4WD Remote Control Drift Car",
+      priceUsd: "12.26",
+      url: "https://m.shein.com/ar/product-p-580456690.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
+      icon: "gifts",
+    },
   ],
 
   // الأسئلة الشائعة (مختصرة ومباشرة)
@@ -124,8 +203,8 @@ window.SIGMA_DATA = {
     {
       qAr: "هل أشتري من Sigma مباشرة؟",
       qEn: "Do I buy directly from Sigma?",
-      aAr: "لا. Sigma يعرض لك الصفقات فقط، والشراء والدفع يتمان مباشرة على موقع AliExpress أو Temu.",
-      aEn: "No. Sigma curates partner deals; checkout and payment happen directly on AliExpress or Temu.",
+      aAr: "لا. Sigma يعرض لك الصفقات فقط، والشراء والدفع يتمان مباشرة على موقع AliExpress أو Temu أو SHEIN.",
+      aEn: "No. Sigma curates partner deals; checkout and payment happen directly on AliExpress, Temu or SHEIN.",
     },
     {
       qAr: "هل يزيد السعر إذا اشتريت عبر الرابط؟",
@@ -136,8 +215,8 @@ window.SIGMA_DATA = {
     {
       qAr: "من المسؤول عن الشحن والاسترجاع؟",
       qEn: "Who handles shipping and returns?",
-      aAr: "الشركة الشريكة التي اشتريت منها (AliExpress أو Temu) وفق سياساتها المعلنة.",
-      aEn: "The partner store you bought from (AliExpress or Temu) under their stated policies.",
+      aAr: "الشركة الشريكة التي اشتريت منها (AliExpress أو Temu أو SHEIN) وفق سياساتها المعلنة.",
+      aEn: "The partner store you bought from (AliExpress, Temu or SHEIN) under their stated policies.",
     },
     {
       qAr: "هل أحتاج حساباً للتصفح؟",
