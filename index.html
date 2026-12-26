@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20261226-6" />
+  <link rel="stylesheet" href="./styles.css?v=20261226-7" />
 </head>
 <body>
   <div class="announcement"><span data-i18n="announcement">عروض مختارة للكويت · الشراء والدفع والشحن لدى الشريك</span></div>
@@ -29,7 +29,7 @@
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#categories" data-i18n="navCategories">الأقسام</a>
         <a href="#offers" data-i18n="navOffers">العروض</a>
-        <a href="#how" data-i18n="navHow">كيف يعمل؟</a>
+        <a href="#" data-modal="faq" data-i18n="navHow">كيف يعمل؟</a>
       </nav>
 
       <div class="header-actions">
@@ -61,7 +61,7 @@
     <div class="mobile-drawer-links">
       <a href="#categories" data-i18n="navCategories">الأقسام</a>
       <a href="#offers" data-i18n="navOffers">العروض</a>
-      <a href="#how" data-i18n="navHow">كيف يعمل؟</a>
+      <a href="#" data-modal="faq" data-i18n="navHow">كيف يعمل؟</a>
     </div>
     <div class="mobile-drawer-meta">
       <span data-i18n="region">الكويت</span>
@@ -78,7 +78,7 @@
           <p class="hero-subtitle" data-i18n="heroSub">تصفح العروض المختارة هنا، وانتقل لإتمام الشراء والدفع والشحن مباشرة على موقع المتجر الشريك.</p>
           <div class="hero-actions">
             <a href="#offers" class="btn-primary" data-i18n="heroCta">تصفح العروض</a>
-            <a href="#how" class="btn-text" data-i18n="heroSecondary">كيف يعمل؟</a>
+            <a href="#" data-modal="faq" class="btn-text" data-i18n="heroSecondary">كيف يعمل؟</a>
           </div>
           <div class="hero-trust" aria-label="Sigma highlights">
             <span data-i18n="trustOffers">15 عرضًا مختارًا</span>
@@ -321,15 +321,9 @@
       </div>
     </section>
 
-    <section id="how" class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title" data-i18n="howTitle">كيف يعمل Sigma؟</h2>
-        </div>
-        <div id="steps-grid" class="steps-grid"></div>
-        <p class="single-disclosure" data-i18n="disclosureLine">إفصاح الشراكة: روابط Sigma وأكوادها (بما فيها كود SHEIN) بالعمولة دون أي تكلفة إضافية عليك، والأسعار تقريبية بالدولار والسعر النهائي عند الشريك قبل الدفع.</p>
-      </div>
-    </section>
+    <div class="container">
+      <p class="single-disclosure" data-i18n="disclosureLine">إفصاح الشراكة: روابط Sigma وأكوادها (بما فيها كود SHEIN) بالعمولة دون أي تكلفة إضافية عليك، والأسعار تقريبية بالدولار والسعر النهائي عند الشريك قبل الدفع.</p>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -369,7 +363,7 @@
     </div>
   </div>
 
-  <script src="./data.js?v=20261226-6"></script>
-  <script src="./app.js?v=20261226-6"></script>
+  <script src="./data.js?v=20261226-7"></script>
+  <script src="./app.js?v=20261226-7"></script>
 </body>
 </html>

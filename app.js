@@ -156,18 +156,6 @@
     setText("copy-shein-btn", c.copyCode);
     byId("copy-shein-btn")?.classList.remove("copied");
 
-    const stepsEl = byId("steps-grid");
-    if (!stepsEl) return;
-    stepsEl.innerHTML = c.steps
-      .map(
-        (s, i) => `
-      <div class="step-card">
-        <div class="step-num">0${i + 1}</div>
-        <h3>${s.title}</h3>
-        <p>${s.desc}</p>
-      </div>`
-      )
-      .join("");
   }
 
   function renderCategories() {
@@ -283,10 +271,16 @@
 
     if (type === "faq") {
       titleEl.textContent = c.footerFaq;
-      bodyEl.innerHTML = data.faqs
+      const howItem = `
+        <details class="faq-item" open>
+          <summary>${c.howTitle}</summary>
+          ${c.steps.map((s, i) => `<p><strong>0${i + 1} — ${s.title}:</strong> ${s.desc}</p>`).join("")}
+          <p>${c.disclosureLine}</p>
+        </details>`;
+      bodyEl.innerHTML = howItem + data.faqs
         .map(
-          (f, i) => `
-        <details class="faq-item" ${i === 0 ? "open" : ""}>
+          (f) => `
+        <details class="faq-item">
           <summary>${lang === "ar" ? f.qAr : f.qEn}</summary>
           <p>${lang === "ar" ? f.aAr : f.aEn}</p>
         </details>`
