@@ -77,7 +77,7 @@ window.SIGMA_DATA = {
       priceUsd: "13.99",
       url: "https://s.click.aliexpress.com/e/_c3l5n4Gv",
       icon: "perfume",
-      image: "https://ae-pic-a1.aliexpress-media.com/kf/Sf5271fad5eff426bae2b05fc45c9f4697.jpg",
+      image: "assets/aliexpress-perfume.svg",
     },
     {
       id: "shein-flexible-desk-lamp-499220955",
@@ -110,7 +110,7 @@ window.SIGMA_DATA = {
       priceUsd: "17.87",
       url: "https://s.click.aliexpress.com/e/_c3dYdR0f",
       icon: "hoodie",
-      image: "https://ae-pic-a1.aliexpress-media.com/kf/Se29ebb47467d4cc7afc47857b6c55cd9I.jpg",
+      image: "assets/aliexpress-hoodie.svg",
     },
     {
       id: "shein-thick-yoga-mat-580201462",
