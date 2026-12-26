@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sigma | سيجما — عروض مختارة للكويت</title>
+  <meta name="description" content="Sigma (سيجما): منصة منظمة لاكتشاف أفضل عروض AliExpress و Temu لجمهور الكويت." />
+  <link rel="icon" type="image/svg+xml" href="./logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Sigma">
+        <span class="brand-mark">
+          <svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+            <path d="M84 31L75 22H42L27 37V44L49 60L27 76V83L42 98H75L84 89L73 78L65 86H47L42 81L66 60L42 39L47 34H65L73 42L84 31Z" fill="#C59F38"/>
+          </svg>
+        </span>
+        <span class="brand-name">
+          <span class="brand-en">Sigma</span>
+          <span class="brand-ar">سيجما</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#categories" data-i18n="navCategories">الأقسام</a>
+        <a href="#offers" data-i18n="navOffers">العروض</a>
+        <a href="#how" data-i18n="navHow">كيف يعمل؟</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="region-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span data-i18n="region">الكويت</span>
+        </span>
+
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" id="lang-ar" class="lang-btn active">عربي</button>
+          <button type="button" id="lang-en" class="lang-btn">EN</button>
+        </div>
+
+        <button type="button" id="menu-btn" class="menu-btn" aria-label="Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer">
+    <div class="mobile-drawer-links">
+      <a href="#categories" data-i18n="navCategories">الأقسام</a>
+      <a href="#offers" data-i18n="navOffers">العروض</a>
+      <a href="#how" data-i18n="navHow">كيف يعمل؟</a>
+    </div>
+    <div class="mobile-drawer-meta">
+      <span data-i18n="region">الكويت</span>
+      <span>AliExpress · Temu</span>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker" data-i18n="kicker">عروض مختارة للكويت</span>
+          <h1 data-i18n="heroTitle">أفضل صفقات AliExpress و Temu في مكان واحد</h1>
+          <p class="hero-subtitle" data-i18n="heroSub">تصفح العروض المختارة هنا، وانتقل لإتمام الشراء والدفع والشحن مباشرة على موقع المتجر الشريك.</p>
+          <div class="hero-actions">
+            <a href="#offers" class="btn-primary" data-i18n="heroCta">تصفح العروض</a>
+            <a href="#how" class="btn-text" data-i18n="heroSecondary">كيف يعمل؟</a>
+          </div>
+        </div>
+
+        <aside class="hero-emblem" aria-label="Sigma Brand Mark">
+          <svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+            <path d="M84 31L75 22H42L27 37V44L49 60L27 76V83L42 98H75L84 89L73 78L65 86H47L42 81L66 60L42 39L47 34H65L73 42L84 31Z" fill="#C59F38"/>
+          </svg>
+          <div>
+            <p class="hero-emblem-title">Sigma</p>
+            <p class="hero-emblem-ar">سيجما</p>
+          </div>
+          <div class="hero-emblem-meta" data-i18n="emblemMeta">تسوق مباشر لدى الشريك</div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" data-i18n="categoriesTitle">الأقسام</h2>
+            <p class="section-note" data-i18n="categoriesSub">7 أقسام واضحة بدون تكرار — اضغط أي قسم لعرض صفقاته.</p>
+          </div>
+        </div>
+        <div id="categories-grid" class="categories-grid"></div>
+      </div>
+    </section>
+
+    <section id="offers" class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" data-i18n="offersTitle">العروض المتاحة</h2>
+            <p class="section-note" data-i18n="offersSub">الأسعار تقريبية بالدولار، والسعر النهائي بالدينار يظهر عند الشريك قبل الدفع.</p>
+          </div>
+        </div>
+
+        <div id="filter-bar" class="filter-bar" role="tablist" aria-label="Filter offers by category"></div>
+        <div id="offers-grid" class="offers-grid"></div>
+
+        <div class="temu-card">
+          <div class="temu-info">
+            <h3 id="temu-title">تسوق على Temu</h3>
+            <p id="temu-desc"></p>
+          </div>
+          <div class="temu-controls">
+            <div class="code-box">
+              <span id="temu-code" class="code-value">rfd667655</span>
+              <button type="button" id="copy-btn" class="copy-btn" data-i18n="copyCode">نسخ الكود</button>
+            </div>
+            <a id="temu-link" class="btn-primary" href="https://www.temu.com/" target="_blank" rel="noopener noreferrer sponsored" data-i18n="temuCta">تسوق في Temu ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="howTitle">كيف يعمل Sigma؟</h2>
+        </div>
+        <div id="steps-grid" class="steps-grid"></div>
+        <p class="single-disclosure" data-i18n="disclosureLine">إفصاح الشراكة: روابط Sigma بالعمولة دون أي تكلفة إضافية عليك.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="#top">
+          <span class="brand-mark">
+            <svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+              <path d="M84 31L75 22H42L27 37V44L49 60L27 76V83L42 98H75L84 89L73 78L65 86H47L42 81L66 60L42 39L47 34H65L73 42L84 31Z" fill="#C59F38"/>
+            </svg>
+          </span>
+          <span class="brand-name">
+            <span class="brand-en">Sigma</span>
+            <span class="brand-ar">سيجما</span>
+          </span>
+        </a>
+
+        <div class="footer-links">
+          <button type="button" data-modal="faq" data-i18n="footerFaq">الأسئلة الشائعة</button>
+          <button type="button" data-modal="privacy" data-i18n="footerTerms">الخصوصية والشروط</button>
+          <button type="button" data-modal="contact" data-i18n="footerContact">تواصل معنا</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footerCopy">Sigma — متجر عروض مختارة لجمهور الكويت</span>
+        <span>© 2026 Sigma</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="info-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modal-title"></h3>
+        <button type="button" id="modal-close" class="modal-close" aria-label="Close">×</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
