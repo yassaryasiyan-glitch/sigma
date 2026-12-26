@@ -950,3 +950,62 @@ html[dir="rtl"] .code-box {
     padding: 1rem 0.9rem;
   }
 }
+
+
+/* Storefront polish inspired by mobile-first store layouts (Sigma identity retained) */
+.announcement{background:var(--dark);color:var(--gold-bright);text-align:center;font-size:.82rem;font-weight:600;padding:.45rem 1rem}
+.site-header{box-shadow:0 8px 28px rgba(20,20,19,.06)}
+.hero{padding:1.25rem 0 2.25rem}
+.hero-grid{background:radial-gradient(circle at 88% 12%,rgba(205,165,109,.28),transparent 34%),linear-gradient(135deg,#191917,#090909);color:var(--text-light);border:1px solid rgba(205,165,109,.35);border-radius:28px;padding:clamp(1.5rem,4vw,3rem);box-shadow:var(--shadow-md)}
+.hero-kicker{color:var(--gold-bright)}
+.hero-subtitle{color:#d8d2c6}
+.hero .btn-text{color:var(--text-light);border-color:rgba(255,255,255,.28)}
+.hero-trust{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.35rem}
+.hero-trust span{border:1px solid rgba(205,165,109,.38);background:rgba(255,255,255,.05);color:#f3ead9;border-radius:999px;padding:.38rem .75rem;font-size:.82rem;font-weight:600}
+.hero-emblem{background:transparent;border:0;box-shadow:none;padding:0}
+.hero-logo-full{width:min(100%,260px)}
+.section{padding:clamp(2.25rem,5vw,4rem) 0}
+.categories-grid{grid-template-columns:repeat(7,minmax(0,1fr))}
+.cat-card{position:relative;min-height:148px}
+.cat-count{margin-top:auto;color:var(--gold);font-size:.78rem;font-weight:700}
+.section-dark{background:linear-gradient(180deg,#f3efe5,var(--bg));color:var(--text)}
+.section-dark .section-note{color:var(--muted)}
+.view-all{flex-shrink:0;border:1px solid var(--gold);color:var(--gold);background:transparent;border-radius:999px;padding:.55rem 1rem;font-weight:700}
+.view-all:hover{background:var(--gold);color:#fff}
+.filter-bar{padding:.15rem .1rem .65rem}
+.filter-pill{border-color:var(--border);background:#fff;color:var(--muted)}
+.filter-pill:hover{color:var(--text);border-color:var(--gold)}
+.filter-pill.active{background:var(--dark);border-color:var(--dark);color:var(--gold-bright)}
+.offer-card{background:#fff;border-color:var(--border);box-shadow:var(--shadow-sm);padding:.85rem}
+.offer-card:hover{box-shadow:var(--shadow-md);border-color:rgba(154,116,59,.55)}
+.offer-visual{aspect-ratio:1/1;background:radial-gradient(circle at 50% 38%,#fff8ea,#efe4cf);border-color:#eadfc9}
+.offer-visual svg{width:64px;height:64px;color:var(--gold)}
+.offer-partner-tag{background:var(--dark);color:var(--gold-bright);border-color:rgba(205,165,109,.35)}
+.offer-cat{color:var(--gold)}
+.offer-title{color:var(--text);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.offer-footer{flex-direction:column;align-items:stretch;border-top-color:var(--border)}
+.offer-price{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:.35rem .55rem}
+.offer-price-label{width:100%;color:var(--muted)}
+.offer-price-val{color:var(--text);font-size:1.18rem}
+.offer-price-kwd{color:var(--gold);font-weight:700;font-size:.9rem;white-space:nowrap}
+.offer-btn{justify-content:center;background:var(--dark);color:var(--gold-bright);padding:.68rem .8rem}
+.offer-btn:hover{background:var(--gold);color:#fff}
+.temu-card{background:var(--dark);color:var(--text-light);border:1px solid rgba(205,165,109,.35)}
+.temu-info p{color:#cfc8ba}
+@media(max-width:980px){.categories-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:780px){
+ .hero{padding-top:.85rem}
+ .hero-grid{gap:1.25rem;border-radius:22px;padding:1.25rem}
+ .hero-emblem{padding:0}
+ .hero-logo-full{width:min(72vw,230px);margin-bottom:0}
+ .hero h1{font-size:1.85rem}
+ .categories-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.65rem;margin-inline:-1rem;padding-inline:1rem}
+ .cat-card{flex:0 0 138px;min-height:132px;scroll-snap-align:start}
+ .cat-card-hint{display:none}
+ .offers-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+ .offer-card{padding:.7rem;gap:.65rem}
+ .offer-title{font-size:.9rem;min-height:2.7em}
+ .offer-btn{font-size:.8rem;padding-inline:.45rem}
+ .section-head{align-items:center}
+}
+@media(max-width:380px){.offers-grid{gap:.55rem}.offer-price-val{font-size:1.02rem}.offer-price-kwd{font-size:.8rem}}

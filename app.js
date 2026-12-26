@@ -30,6 +30,7 @@
 
   const COPY = {
     ar: {
+      announcement: "عروض مختارة للكويت · الشراء والدفع والشحن لدى الشريك",
       navCategories: "الأقسام",
       navOffers: "العروض",
       navHow: "كيف يعمل؟",
@@ -39,14 +40,18 @@
       heroSub: "تصفح العروض المختارة هنا، وانتقل لإتمام الشراء والدفع والشحن مباشرة على موقع المتجر الشريك.",
       heroCta: "تصفح العروض",
       heroSecondary: "كيف يعمل؟",
+      trustOffers: "15 عرضًا مختارًا",
+      trustPartners: "3 شركاء",
+      trustCheckout: "بدون سلة أو دفع هنا",
       emblemMeta: "تسوق مباشر لدى الشريك",
       categoriesTitle: "الأقسام",
       categoriesSub: "7 أقسام واضحة بدون تكرار — اضغط أي قسم لعرض صفقاته.",
-      offersTitle: "العروض المتاحة",
-      offersSub: "الأسعار تقريبية بالدولار، والسعر النهائي بالدينار يظهر عند الشريك قبل الدفع.",
+      offersTitle: "مختارات Sigma",
+      viewAll: "عرض الكل",
+      offersSub: "أسعار تقريبية بالدولار والدينار، والسعر النهائي يظهر عند الشريك قبل الدفع.",
       allFilter: "الكل",
       fromLabel: "ابتداءً من",
-      shopNow: "تسوق الآن ↗",
+      shopNow: "اشترِ عند الشريك ↗",
       copyCode: "نسخ الكود",
       copied: "تم النسخ ✓",
       temuCta: "تسوق في Temu ↗",
@@ -73,6 +78,7 @@
       socialLabel: "الحساب الرسمي",
     },
     en: {
+      announcement: "Curated deals for Kuwait · Checkout, payment & shipping at the partner",
       navCategories: "Categories",
       navOffers: "Offers",
       navHow: "How it works",
@@ -82,14 +88,18 @@
       heroSub: "Discover handpicked partner deals here, then complete checkout, shipping, and returns directly on the partner store.",
       heroCta: "Browse Offers",
       heroSecondary: "How it works",
+      trustOffers: "15 curated offers",
+      trustPartners: "3 partners",
+      trustCheckout: "No cart or payment here",
       emblemMeta: "Direct checkout on partner sites",
       categoriesTitle: "Categories",
       categoriesSub: "7 clear, non-overlapping categories — tap any to filter offers.",
-      offersTitle: "Available Offers",
-      offersSub: "Approximate USD prices; final price in KWD appears at partner checkout.",
+      offersTitle: "Sigma Picks",
+      viewAll: "View all",
+      offersSub: "Approximate USD and KWD prices; the final price appears at partner checkout.",
       allFilter: "All",
       fromLabel: "From",
-      shopNow: "Shop now ↗",
+      shopNow: "Buy at partner ↗",
       copyCode: "Copy code",
       copied: "Copied ✓",
       temuCta: "Shop Temu ↗",
@@ -170,6 +180,7 @@
         <span class="cat-icon">${ICONS[cat.id] || ICONS.gifts}</span>
         <span class="cat-card-title">${lang === "ar" ? cat.labelAr : cat.labelEn}</span>
         <span class="cat-card-hint">${lang === "ar" ? cat.hintAr : cat.hintEn}</span>
+        <span class="cat-count">${data.offers.filter((o) => o.category === cat.id).length} ${lang === "ar" ? "عروض" : "offers"}</span>
       </button>`
       )
       .join("");
@@ -244,6 +255,7 @@
           <div class="offer-price">
             <span class="offer-price-label">${t().fromLabel}</span>
             <span class="offer-price-val">$${o.priceUsd}</span>
+            <span class="offer-price-kwd">≈ ${(Number(o.priceUsd) * 0.31).toFixed(3)} ${lang === "ar" ? "د.ك" : "KWD"}</span>
           </div>
           <a class="offer-btn" href="${o.url}" target="_blank" rel="noopener noreferrer sponsored">${t().shopNow}</a>
         </div>
@@ -345,6 +357,13 @@
       btn.textContent = t().copyCode;
       btn.classList.remove("copied");
     }, 2200);
+  });
+
+  byId("view-all")?.addEventListener("click", () => {
+    activeCategory = "all";
+    renderFilters();
+    renderOffers();
+    byId("offers")?.scrollIntoView({ behavior: "smooth" });
   });
 
   const menuBtn = byId("menu-btn");

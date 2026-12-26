@@ -10,9 +10,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20261226-3" />
+  <link rel="stylesheet" href="./styles.css?v=20261226-4" />
 </head>
 <body>
+  <div class="announcement"><span data-i18n="announcement">عروض مختارة للكويت · الشراء والدفع والشحن لدى الشريك</span></div>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Sigma">
@@ -79,6 +80,11 @@
             <a href="#offers" class="btn-primary" data-i18n="heroCta">تصفح العروض</a>
             <a href="#how" class="btn-text" data-i18n="heroSecondary">كيف يعمل؟</a>
           </div>
+          <div class="hero-trust" aria-label="Sigma highlights">
+            <span data-i18n="trustOffers">15 عرضًا مختارًا</span>
+            <span data-i18n="trustPartners">3 شركاء</span>
+            <span data-i18n="trustCheckout">بدون سلة أو دفع هنا</span>
+          </div>
         </div>
 
         <aside class="hero-emblem" aria-label="Sigma Brand Mark">
@@ -111,9 +117,10 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 class="section-title" data-i18n="offersTitle">العروض المتاحة</h2>
-            <p class="section-note" data-i18n="offersSub">الأسعار تقريبية بالدولار، والسعر النهائي بالدينار يظهر عند الشريك قبل الدفع.</p>
+            <h2 class="section-title" data-i18n="offersTitle">مختارات Sigma</h2>
+            <p class="section-note" data-i18n="offersSub">أسعار تقريبية بالدولار والدينار، والسعر النهائي يظهر عند الشريك قبل الدفع.</p>
           </div>
+          <button type="button" id="view-all" class="view-all" data-i18n="viewAll">عرض الكل</button>
         </div>
 
         <div id="filter-bar" class="filter-bar" role="tablist" aria-label="Filter offers by category"></div>
@@ -125,8 +132,8 @@
               <h3 class="offer-title">حذاء رياضي خفيف للجري والمشي</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$9.79</span></div>
-              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c3tJh9V9" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$9.79</span><span class="offer-price-kwd">≈ 3.035 د.ك</span></div>
+              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c3tJh9V9" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -136,8 +143,8 @@
               <h3 class="offer-title">سماعات بلوتوث لاسلكية بعزل ضوضاء</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$8.72</span></div>
-              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c3iWjKZ7" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$8.72</span><span class="offer-price-kwd">≈ 2.703 د.ك</span></div>
+              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c3iWjKZ7" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -147,8 +154,8 @@
               <h3 class="offer-title">عطر عربي للرجال — 100 مل</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$13.99</span></div>
-              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c3l5n4Gv" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$13.99</span><span class="offer-price-kwd">≈ 4.337 د.ك</span></div>
+              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c3l5n4Gv" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -158,8 +165,8 @@
               <h3 class="offer-title">منظم رف توابل عملي للمطبخ</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$6.99</span></div>
-              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c4K8y3eL" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$6.99</span><span class="offer-price-kwd">≈ 2.167 د.ك</span></div>
+              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c4K8y3eL" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -169,8 +176,8 @@
               <h3 class="offer-title">كتاب أنشطة تعليمية للأطفال</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$7.46</span></div>
-              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c4aYFf6N" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$7.46</span><span class="offer-price-kwd">≈ 2.313 د.ك</span></div>
+              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c4aYFf6N" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -180,8 +187,8 @@
               <h3 class="offer-title">هودي شتوي مبطن للرجال</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$17.87</span></div>
-              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c3dYdR0f" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$17.87</span><span class="offer-price-kwd">≈ 5.540 د.ك</span></div>
+              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c3dYdR0f" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -191,8 +198,8 @@
               <h3 class="offer-title">طقم أحزمة مقاومة للتمرين (11 قطعة)</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$7.25</span></div>
-              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c4Y8u1Pz" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$7.25</span><span class="offer-price-kwd">≈ 2.248 د.ك</span></div>
+              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c4Y8u1Pz" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -202,8 +209,8 @@
               <h3 class="offer-title">ساعة ذكية AMOLED بمكالمات بلوتوث</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$10.48</span></div>
-              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c3b6tWcT" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$10.48</span><span class="offer-price-kwd">≈ 3.249 د.ك</span></div>
+              <a class="offer-btn" href="https://s.click.aliexpress.com/e/_c3b6tWcT" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -213,8 +220,8 @@
               <h3 class="offer-title">Modelyn فستان نسائي أنيق مزين بالدانتيل وحزام معدني</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$23.19</span></div>
-              <a class="offer-btn" href="https://m.shein.com/ar/product-p-572493538.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$23.19</span><span class="offer-price-kwd">≈ 7.189 د.ك</span></div>
+              <a class="offer-btn" href="https://m.shein.com/ar/product-p-572493538.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -224,8 +231,8 @@
               <h3 class="offer-title">أحذية جري خفيفة الوزن وقابلة للتنفس للجنسين</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$11.81</span></div>
-              <a class="offer-btn" href="https://m.shein.com/ar/product-p-461329398.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$11.81</span><span class="offer-price-kwd">≈ 3.661 د.ك</span></div>
+              <a class="offer-btn" href="https://m.shein.com/ar/product-p-461329398.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -235,8 +242,8 @@
               <h3 class="offer-title">حصيرة يوغا متعددة الألوان فائقة الرقة</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$8.00</span></div>
-              <a class="offer-btn" href="https://m.shein.com/ar/product-p-569281226.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$8.00</span><span class="offer-price-kwd">≈ 2.480 د.ك</span></div>
+              <a class="offer-btn" href="https://m.shein.com/ar/product-p-569281226.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -246,8 +253,8 @@
               <h3 class="offer-title">عطر فيري الملاك 50 مل برائحة وردة وردية</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$4.00</span></div>
-              <a class="offer-btn" href="https://m.shein.com/ar/product-p-163755595.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$4.00</span><span class="offer-price-kwd">≈ 1.240 د.ك</span></div>
+              <a class="offer-btn" href="https://m.shein.com/ar/product-p-163755595.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -257,8 +264,8 @@
               <h3 class="offer-title">مصباح مكتب LED بقاعدة دائرية بيضاء قابل للشحن</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$3.84</span></div>
-              <a class="offer-btn" href="https://m.shein.com/ar/product-p-334455195.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$3.84</span><span class="offer-price-kwd">≈ 1.190 د.ك</span></div>
+              <a class="offer-btn" href="https://m.shein.com/ar/product-p-334455195.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -268,8 +275,8 @@
               <h3 class="offer-title">لوح تطابق الأشكال 3D لعبة تعليمية معرفية مبكرة</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$4.26</span></div>
-              <a class="offer-btn" href="https://m.shein.com/ar/product-p-162822360.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$4.26</span><span class="offer-price-kwd">≈ 1.321 د.ك</span></div>
+              <a class="offer-btn" href="https://m.shein.com/ar/product-p-162822360.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
           <article class="offer-card">
@@ -279,8 +286,8 @@
               <h3 class="offer-title">سيارة درفت رباعية الدفع بالتحكم عن بعد 2.4 جيجاهرتز</h3>
             </div>
             <div class="offer-footer">
-              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$12.26</span></div>
-              <a class="offer-btn" href="https://m.shein.com/ar/product-p-580456690.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">تسوق الآن ↗</a>
+              <div class="offer-price"><span class="offer-price-label">ابتداءً من</span><span class="offer-price-val">$12.26</span><span class="offer-price-kwd">≈ 3.801 د.ك</span></div>
+              <a class="offer-btn" href="https://m.shein.com/ar/product-p-580456690.html?url_from=affiliate_koc_6836066190&amp;ad_type=KOC&amp;campaign=picklist&amp;koc_id=6836066190&amp;picks_delivery_id=7993236&amp;campaign_id=530" target="_blank" rel="noopener noreferrer sponsored">اشترِ عند الشريك ↗</a>
             </div>
           </article>
         </div>
@@ -362,7 +369,7 @@
     </div>
   </div>
 
-  <script src="./data.js?v=20261226-3"></script>
-  <script src="./app.js?v=20261226-3"></script>
+  <script src="./data.js?v=20261226-4"></script>
+  <script src="./app.js?v=20261226-4"></script>
 </body>
 </html>
