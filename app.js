@@ -36,12 +36,12 @@
       navHow: "كيف يعمل؟",
       region: "الكويت",
       kicker: "عروض مختارة للكويت",
-      heroTitle: "أفضل صفقات AliExpress و Temu و SHEIN في مكان واحد",
+      heroTitle: "أفضل صفقات Temu و SHEIN في مكان واحد",
       heroSub: "تصفح العروض المختارة هنا، وانتقل لإتمام الشراء والدفع والشحن مباشرة على موقع المتجر الشريك.",
       heroCta: "تصفح العروض",
       heroSecondary: "كيف يعمل؟",
       trustOffers: "15 عرضًا مختارًا",
-      trustPartners: "3 شركاء",
+      trustPartners: "شريكان",
       trustCheckout: "بدون سلة أو دفع هنا",
       emblemMeta: "تسوق مباشر لدى الشريك",
       categoriesTitle: "الأقسام",
@@ -58,7 +58,7 @@
       howTitle: "كيف يعمل سيجما؟",
       steps: [
         { title: "اختر العرض", desc: "تصفح الأقسام السبعة واختر المنتج المناسب لك." },
-        { title: "انتقل للشريك", desc: "يفتح لك المنتج مباشرة على AliExpress أو Temu أو SHEIN." },
+        { title: "انتقل للشريك", desc: "يفتح لك المنتج مباشرة على Temu أو SHEIN." },
         { title: "ادفع واستلم منه", desc: "الطلب والشحن والاسترجاع تتم لدى الشركة الشريكة." },
       ],
       disclosureLine: "إفصاح الشراكة: روابط Sigma وأكوادها (بما فيها كود SHEIN) بالعمولة دون أي تكلفة إضافية عليك، والأسعار تقريبية بالدولار والسعر النهائي عند الشريك قبل الدفع.",
@@ -69,7 +69,7 @@
       privacyTitle: "الخصوصية والشروط",
       privacyHtml: `
         <p><strong>سياسة الخصوصية:</strong> لا يتطلب تصفح Sigma تسجيل دخول أو إنشاء حساب، ولا نقوم بجمع بيانات الدفع أو العناوين.</p>
-        <p><strong>الشروط:</strong> Sigma منصة تسويق بالعمولة تعرض روابط لشركاء معتمدين (AliExpress و Temu و SHEIN). الأسعار تقريبية وقابلة للتغيير، والمسؤولية الكاملة عن الطلب والشحن والاسترجاع لدى المتجر الشريك.</p>
+        <p><strong>الشروط:</strong> Sigma منصة تسويق بالعمولة تعرض روابط لشركاء معتمدين (Temu و SHEIN). الأسعار تقريبية وقابلة للتغيير، والمسؤولية الكاملة عن الطلب والشحن والاسترجاع لدى المتجر الشريك.</p>
       `,
       contactTitle: "تواصل معنا",
       contactNote: "يمكنك تحديث البريد وحساب التواصل بسهولة من ملف data.js:",
@@ -84,12 +84,12 @@
       navHow: "How it works",
       region: "Kuwait",
       kicker: "Curated deals for Kuwait",
-      heroTitle: "Top AliExpress, Temu & SHEIN finds in one calm place",
+      heroTitle: "Top Temu & SHEIN finds in one calm place",
       heroSub: "Discover handpicked partner deals here, then complete checkout, shipping, and returns directly on the partner store.",
       heroCta: "Browse Offers",
       heroSecondary: "How it works",
       trustOffers: "15 curated offers",
-      trustPartners: "3 partners",
+      trustPartners: "2 partners",
       trustCheckout: "No cart or payment here",
       emblemMeta: "Direct checkout on partner sites",
       categoriesTitle: "Categories",
@@ -106,7 +106,7 @@
       howTitle: "How Sigma works",
       steps: [
         { title: "Pick a deal", desc: "Browse the 7 clean categories and pick what you like." },
-        { title: "Visit partner", desc: "Open the deal directly on AliExpress, Temu or SHEIN." },
+        { title: "Visit partner", desc: "Open the deal directly on Temu or SHEIN." },
         { title: "Buy from them", desc: "Payment, shipping, and returns happen at the partner." },
       ],
       disclosureLine: "Affiliate disclosure: Sigma links and codes (including the SHEIN code) may earn commission at no extra cost to you; prices are approximate in USD and the final price is shown by the partner before payment.",
@@ -117,7 +117,7 @@
       privacyTitle: "Privacy & Terms",
       privacyHtml: `
         <p><strong>Privacy:</strong> Browsing Sigma requires no account or login. We do not collect payment details or shipping addresses.</p>
-        <p><strong>Terms:</strong> Sigma is an affiliate storefront linking to AliExpress, Temu and SHEIN. Prices are approximate and subject to change; checkout, delivery, and returns are handled by the partner store.</p>
+        <p><strong>Terms:</strong> Sigma is an affiliate storefront linking to Temu and SHEIN. Prices are approximate and subject to change; checkout, delivery, and returns are handled by the partner store.</p>
       `,
       contactTitle: "Contact",
       contactNote: "Update your official email and handle anytime inside data.js:",
