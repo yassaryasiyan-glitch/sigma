@@ -77,7 +77,7 @@ window.SIGMA_DATA = {
       priceUsd: "5.99",
       url: "https://m.shein.com/ar/product-p-40644033.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "perfume",
-      image: "https://img.ltwebstatic.com/v4/j/spmp/2025/11/07/da/1762479799d8d8fbf2aafddcfb1eaecf8f_thumbnail_405x.webp",
+      image: "./assets/shein-perfume-40644033.svg",
     },
     {
       id: "shein-flexible-desk-lamp-499220955",
@@ -110,7 +110,7 @@ window.SIGMA_DATA = {
       priceUsd: "22.92",
       url: "https://m.shein.com/ar/product-p-568934689.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "fashion",
-      image: "https://img.ltwebstatic.com/v4/j/pi/2026/07/20/6d/1784529950a8ee48ee34cfa3f5da2eae1b_thumbnail_405x552.webp",
+      image: "./assets/shein-dress-568934689.svg",
     },
     {
       id: "shein-thick-yoga-mat-580201462",
