@@ -121,7 +121,7 @@ window.SIGMA_DATA = {
       priceUsd: "12.61",
       url: "https://m.shein.com/ar/product-p-461230731.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "shoe",
-      image: "https://img.ltwebstatic.com/v4/j/spmp/2026/05/08/2c/17782229404e993ea407251da5fc45d249af3aa84b_thumbnail_750x999.avif",
+      image: "./assets/shein-running-shoes-461230731.svg",
     },
     {
       id: "shein-tws-earbuds-430294852",
@@ -132,7 +132,7 @@ window.SIGMA_DATA = {
       priceUsd: "3.63",
       url: "https://m.shein.com/ar/product-p-430294852.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "audio",
-      image: "https://img.ltwebstatic.com/v4/p/spmp/2026/03/17/8f/177371217810f5e27b3331bc1acb8ad45fede448f7_thumbnail_750x999.avif",
+      image: "./assets/shein-tws-earbuds-430294852.svg",
     },
     {
       id: "shein-floral-perfume-40644033",
@@ -154,7 +154,7 @@ window.SIGMA_DATA = {
       priceUsd: "3.67",
       url: "https://m.shein.com/ar/product-p-499220955.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "home",
-      image: "https://img.ltwebstatic.com/v4/j/spmp/2026/07/26/97/17850707066273b061de9b27bd510bb612719a2173_thumbnail_750x999.avif",
+      image: "./assets/shein-flexible-desk-lamp-499220955.svg",
     },
     {
       id: "shein-kids-backpack-110520280",
@@ -165,7 +165,7 @@ window.SIGMA_DATA = {
       priceUsd: "7.76",
       url: "https://m.shein.com/ar/product-p-110520280.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "kids",
-      image: "https://img.ltwebstatic.com/v4/j/spmp/2025/06/23/28/1750669600645e24b1ae805ffd55e2366bd71bb2b3_thumbnail_750x999.avif",
+      image: "./assets/shein-kids-backpack-110520280.svg",
     },
     {
       id: "shein-lace-evening-dress-568934689",
@@ -187,7 +187,7 @@ window.SIGMA_DATA = {
       priceUsd: "8.00",
       url: "https://m.shein.com/ar/product-p-580201462.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "fitness",
-      image: "https://img.ltwebstatic.com/v4/j/spmp/2026/11/20/65/17951791506656e99a6334df30355445614cf8bb16_thumbnail_750x999.avif",
+      image: "./assets/shein-thick-yoga-mat-580201462.svg",
     },
     {
       id: "shein-butterfly-necklace-29889199",
@@ -198,7 +198,7 @@ window.SIGMA_DATA = {
       priceUsd: "7.82",
       url: "https://m.shein.com/ar/product-p-29889199.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "gifts",
-      image: "https://img.ltwebstatic.com/v4/j/spmp/2026/04/09/87/17757071349da8cb87d992968dd3d69f081bb3aa66_thumbnail_750x999.avif",
+      image: "./assets/shein-butterfly-necklace-29889199.svg",
     },
     {
       id: "shein-dress",
@@ -209,7 +209,7 @@ window.SIGMA_DATA = {
       priceUsd: "23.19",
       url: "https://m.shein.com/ar/product-p-572493538.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "fashion",
-      image: "https://img.ltwebstatic.com/v4/j/smartflow/2026/10/07/12/17913699156464e5a1efd82dd0e16cc7ac2763f6c2_thumbnail_900x.webp",
+      image: "./assets/shein-dress.svg",
     },
     {
       id: "shein-shoes",
@@ -220,7 +220,7 @@ window.SIGMA_DATA = {
       priceUsd: "11.81",
       url: "https://m.shein.com/ar/product-p-461329398.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "shoe",
-      image: "https://img.ltwebstatic.com/v4/j/spmp/2026/05/08/e9/17782228656df14c893e24558a7d19678bb5141281_thumbnail_900x.webp",
+      image: "./assets/shein-shoes.svg",
     },
     {
       id: "shein-yoga-mat",
@@ -231,7 +231,7 @@ window.SIGMA_DATA = {
       priceUsd: "8.00",
       url: "https://m.shein.com/ar/product-p-569281226.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "fitness",
-      image: "https://img.ltwebstatic.com/v4/j/pi/2026/09/21/62/17899782722fac71a6a5738907f237d45037fb9e2e_thumbnail_405x.avif",
+      image: "./assets/shein-yoga-mat.svg",
     },
     {
       id: "shein-perfume",
@@ -242,7 +242,7 @@ window.SIGMA_DATA = {
       priceUsd: "4.00",
       url: "https://m.shein.com/ar/product-p-163755595.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "perfume",
-      image: "https://img.ltwebstatic.com/v4/j/spmp/2025/08/12/ba/175498371543b417a8ca8e65b5a5dc7af0e7cd8468_thumbnail_405x.avif",
+      image: "./assets/shein-perfume.svg",
     },
     {
       id: "shein-desk-lamp",
@@ -253,7 +253,7 @@ window.SIGMA_DATA = {
       priceUsd: "3.84",
       url: "https://m.shein.com/ar/product-p-334455195.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "home",
-      image: "https://img.ltwebstatic.com/v4/j/spmp/2026/06/12/31/17812296111e87100d994b9fcea3e177461c6ed351_thumbnail_405x.avif",
+      image: "./assets/shein-desk-lamp.svg",
     },
     {
       id: "shein-kids-toy",
@@ -264,7 +264,7 @@ window.SIGMA_DATA = {
       priceUsd: "4.26",
       url: "https://m.shein.com/ar/product-p-162822360.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "kids",
-      image: "https://img.ltwebstatic.com/images3_spmp/2024/12/04/82/173328182127f6e5b1c35bac432a75c8f98e407886_thumbnail_405x.avif",
+      image: "./assets/shein-kids-toy.svg",
     },
     {
       id: "shein-rc-car",
@@ -275,7 +275,7 @@ window.SIGMA_DATA = {
       priceUsd: "12.26",
       url: "https://m.shein.com/ar/product-p-580456690.html?url_from=affiliate_koc_6836066190&ad_type=KOC&campaign=picklist&koc_id=6836066190&picks_delivery_id=7993236&campaign_id=530",
       icon: "gifts",
-      image: "https://img.ltwebstatic.com/v4/p/spmp/2026/11/10/5b/17942994491e6470ec5ae0769b992987d989fe7147_thumbnail_405x.avif",
+      image: "./assets/shein-rc-car.svg",
     },
     {
       id: "temu-kitchen-roll-holders",
@@ -286,7 +286,7 @@ window.SIGMA_DATA = {
       priceUsd: "2.00",
       url: "https://temu.to/k/ek900i12qrn",
       icon: "home",
-      image: "https://img.kwcdn.com/product/open/6e7b6da29b224acd98fca5ea6d86759b-goods.jpeg",
+      image: "./assets/temu-kitchen-roll-holders.svg",
     },
     {
       id: "temu-sports-bottle",
@@ -297,7 +297,7 @@ window.SIGMA_DATA = {
       priceUsd: "5.06",
       url: "https://temu.to/k/ek900i12qrn",
       icon: "fitness",
-      image: "https://img.kwcdn.com/product/Fancyalgo/VirtualModelMatting/30270f665e07d281daaf1412f99272f5.svg",
+      image: "./assets/temu-sports-bottle.svg",
     },
     {
       id: "temu-perfume-set-5",
@@ -308,7 +308,7 @@ window.SIGMA_DATA = {
       priceUsd: "4.65",
       url: "https://temu.to/k/ek900i12qrn",
       icon: "perfume",
-      image: "https://img.kwcdn.com/product/fancy/93526175-37c8-4527-9b45-c689e1ffb3a0.svg",
+      image: "./assets/temu-perfume-set-5.svg",
     },
   ],
 
