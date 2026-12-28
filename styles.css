@@ -1040,3 +1040,18 @@ html[dir="rtl"] .code-box {
 .offer-footer{margin-top:auto}
 .cat-card{height:100%}
 @media(max-width:780px){.hero-trust{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-trust span{font-size:.78rem;padding:.5rem .6rem}}
+
+/* Smart Sols-inspired organization: dual CTA, benefits, trust steps (Sigma identity) */
+.btn-secondary{display:inline-flex;align-items:center;justify-content:center;padding:.82rem 1.4rem;border-radius:999px;border:1.5px solid rgba(205,165,109,.65);color:var(--gold-bright);font-weight:700;font-size:.95rem;background:transparent}
+.btn-secondary:hover{background:rgba(205,165,109,.14)}
+.section-kicker{display:inline-block;color:var(--gold);font-weight:700;font-size:.85rem;margin-bottom:.35rem}
+.why-section{padding-bottom:0}
+.why-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.why-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius-md);padding:1.3rem 1.2rem;box-shadow:var(--shadow-sm)}
+.why-card:hover{border-color:rgba(154,116,59,.55);box-shadow:var(--shadow-md)}
+.why-num{color:var(--gold);font-weight:800;font-size:.9rem;letter-spacing:.08em}
+.why-card h3{margin:.45rem 0 .3rem;font-size:1.05rem}
+.why-card p{margin:0;color:var(--muted);font-size:.9rem}
+.how-section{padding-top:0}
+@media(max-width:980px){.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:780px){.hero-actions .btn-primary,.hero-actions .btn-secondary{flex:1 1 0;padding-inline:.6rem;text-align:center}.why-grid{gap:.75rem}.why-card{padding:1rem .9rem}}
